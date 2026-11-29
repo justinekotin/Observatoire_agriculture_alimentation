@@ -47,7 +47,6 @@ Cet indicateur permet de comparer la part du territoire communal occupée par le
 
 ## 6. Résultat et compétences mobilisées
 Ce travail m’a permis de contribuer à une démarche de valorisation des données territoriales, depuis leur préparation jusqu’à leur restitution dans une plateforme web interactive.
-- Les principales compétences mobilisées sont :
 - Préparation et contrôle des données.
 - Traitement et analyse spatiale.
 - Croisement de sources et calcul d’indicateurs.
